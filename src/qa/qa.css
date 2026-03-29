@@ -1,0 +1,420 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;700&display=swap');
+
+body.qa-platform-active {
+  font-family: 'Manrope', -apple-system, BlinkMacSystemFont, sans-serif;
+  background:
+    radial-gradient(circle at top left, rgba(255, 77, 141, 0.12), transparent 28%),
+    radial-gradient(circle at top right, rgba(59, 130, 246, 0.12), transparent 24%),
+    linear-gradient(180deg, #07080b 0%, #0b0d12 48%, #07080b 100%);
+}
+
+body.qa-platform-active[data-qa-theme='dark'] {
+  --background: 222 20% 6%;
+  --foreground: 0 0% 97%;
+  --card: 222 18% 9%;
+  --card-foreground: 0 0% 97%;
+  --popover: 222 18% 9%;
+  --popover-foreground: 0 0% 97%;
+  --primary: 335 100% 64%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 222 15% 14%;
+  --secondary-foreground: 0 0% 97%;
+  --muted: 223 14% 13%;
+  --muted-foreground: 220 11% 70%;
+  --accent: 24 100% 60%;
+  --accent-foreground: 0 0% 100%;
+  --destructive: 0 84% 60%;
+  --destructive-foreground: 0 0% 100%;
+  --border: 220 14% 17%;
+  --input: 220 14% 17%;
+  --ring: 335 100% 64%;
+  --chart-1: 335 100% 64%;
+  --chart-2: 24 100% 60%;
+  --chart-3: 217 91% 60%;
+  --chart-4: 142 71% 45%;
+  --chart-5: 192 89% 55%;
+}
+
+body.qa-platform-active[data-qa-theme='light'] {
+  --background: 220 25% 98%;
+  --foreground: 222 20% 12%;
+  --card: 0 0% 100%;
+  --card-foreground: 222 20% 12%;
+  --popover: 0 0% 100%;
+  --popover-foreground: 222 20% 12%;
+  --primary: 335 100% 55%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 220 25% 96%;
+  --secondary-foreground: 222 20% 16%;
+  --muted: 220 25% 96%;
+  --muted-foreground: 220 10% 42%;
+  --accent: 24 100% 55%;
+  --accent-foreground: 0 0% 100%;
+  --destructive: 0 84% 60%;
+  --destructive-foreground: 0 0% 100%;
+  --border: 220 18% 88%;
+  --input: 220 18% 88%;
+  --ring: 217 91% 60%;
+  --chart-1: 335 100% 55%;
+  --chart-2: 24 100% 55%;
+  --chart-3: 217 91% 55%;
+  --chart-4: 142 71% 40%;
+  --chart-5: 192 89% 45%;
+}
+
+.qa-app {
+  min-height: 100vh;
+  color: hsl(var(--foreground));
+  position: relative;
+  isolation: isolate;
+}
+
+.qa-app::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  background:
+    linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+    linear-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+  background-size: 84px 84px;
+  mask-image: linear-gradient(180deg, rgba(0, 0, 0, 0.24), transparent 88%);
+  z-index: -2;
+}
+
+body.qa-platform-active[data-qa-theme='light'] .qa-app::before {
+  background:
+    linear-gradient(90deg, rgba(15, 23, 42, 0.035) 1px, transparent 1px),
+    linear-gradient(rgba(15, 23, 42, 0.035) 1px, transparent 1px);
+}
+
+.qa-app::after {
+  content: '';
+  position: fixed;
+  inset: auto -8rem -8rem auto;
+  width: 20rem;
+  height: 20rem;
+  border-radius: 9999px;
+  background: radial-gradient(circle, rgba(255, 124, 56, 0.1), transparent 72%);
+  filter: blur(30px);
+  pointer-events: none;
+  z-index: -1;
+}
+
+.qa-heading {
+  font-family: 'Space Grotesk', 'Manrope', sans-serif;
+  letter-spacing: -0.04em;
+}
+
+.qa-panel {
+  position: relative;
+  backdrop-filter: blur(20px);
+  background: rgba(12, 14, 20, 0.82);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.04),
+    0 24px 60px rgba(0, 0, 0, 0.2);
+}
+
+body.qa-platform-active[data-qa-theme='light'] .qa-panel {
+  background: rgba(255, 255, 255, 0.9);
+  border: 1px solid rgba(15, 23, 42, 0.08);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.8),
+    0 18px 44px rgba(15, 23, 42, 0.09);
+}
+
+.qa-gradient-text {
+  background: linear-gradient(135deg, #ff5f98 0%, #ff8c55 45%, #74a5ff 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.qa-ribbon {
+  position: relative;
+  overflow: hidden;
+}
+
+.qa-ribbon::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  transform: translateX(-100%);
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.08), transparent);
+  animation: qa-sheen 9s linear infinite;
+}
+
+.qa-safe-bottom {
+  padding-bottom: calc(env(safe-area-inset-bottom) + 5rem);
+}
+
+.qa-kicker {
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  font-size: 0.72rem;
+  font-weight: 700;
+}
+
+.qa-divider {
+  height: 1px;
+  background: linear-gradient(90deg, rgba(255, 255, 255, 0.1), transparent 75%);
+}
+
+body.qa-platform-active[data-qa-theme='light'] .qa-divider {
+  background: linear-gradient(90deg, rgba(15, 23, 42, 0.12), transparent 75%);
+}
+
+.qa-shell-header {
+  position: relative;
+  z-index: 20;
+  background: rgba(10, 12, 18, 0.88);
+}
+
+.qa-header-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 15rem) minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 1rem;
+}
+
+.qa-header-brand {
+  min-width: 0;
+}
+
+.qa-header-nav {
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.25rem;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+.qa-header-nav::-webkit-scrollbar {
+  display: none;
+}
+
+.qa-header-controls {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  justify-self: end;
+}
+
+.qa-header-control {
+  flex-shrink: 0;
+}
+
+.qa-header-profile {
+  max-width: 14rem;
+}
+
+.qa-header-menu {
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.04),
+    0 24px 48px rgba(0, 0, 0, 0.28);
+}
+
+body.qa-platform-active[data-qa-theme='light'] .qa-shell-header {
+  background: rgba(255, 255, 255, 0.88);
+}
+
+body.qa-platform-active[data-qa-theme='light'] .qa-header-menu {
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.75),
+    0 18px 34px rgba(15, 23, 42, 0.12);
+}
+
+@media (max-width: 1279px) {
+  .qa-shell-header {
+    position: relative;
+    top: 0;
+    margin-bottom: 1rem;
+    padding: 0;
+    background: transparent;
+    border: 0;
+    box-shadow: none;
+    backdrop-filter: none;
+  }
+
+  .qa-shell-header.qa-panel,
+  body.qa-platform-active[data-qa-theme='light'] .qa-shell-header.qa-panel {
+    background: transparent;
+    border: 0;
+    box-shadow: none;
+  }
+
+  .qa-shell-header > div {
+    gap: 0.75rem;
+  }
+
+  .qa-header-grid {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .qa-header-controls {
+    justify-self: stretch;
+  }
+}
+
+.qa-brand-lockup {
+  min-width: 0;
+}
+
+.qa-brand-lockup img {
+  display: block;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  background: rgba(255, 255, 255, 0.03);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.05),
+    0 10px 30px rgba(0, 0, 0, 0.18);
+}
+
+body.qa-platform-active[data-qa-theme='light'] .qa-brand-lockup img {
+  border-color: rgba(15, 23, 42, 0.08);
+  background: rgba(255, 255, 255, 0.95);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.85),
+    0 10px 24px rgba(15, 23, 42, 0.08);
+}
+
+.qa-brand-mark {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.28rem;
+  width: 2.9rem;
+  height: 2.9rem;
+  padding: 0.45rem;
+  border-radius: 1rem;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  background: rgba(255, 255, 255, 0.03);
+}
+
+body.qa-platform-active[data-qa-theme='light'] .qa-brand-mark {
+  border-color: rgba(15, 23, 42, 0.08);
+  background: rgba(15, 23, 42, 0.03);
+}
+
+.qa-brand-mark span:nth-child(1) {
+  border-radius: 9999px;
+  background: #ff4d8d;
+}
+
+.qa-brand-mark span:nth-child(2) {
+  border-radius: 0.45rem;
+  background: #ff7c38;
+}
+
+.qa-brand-mark span:nth-child(3) {
+  border-radius: 0.45rem;
+  background: #3b82f6;
+}
+
+.qa-brand-mark span:nth-child(4) {
+  border-radius: 9999px;
+  background: #22c55e;
+}
+
+.qa-surface-soft {
+  background: rgba(255, 255, 255, 0.035);
+  border: 1px solid rgba(255, 255, 255, 0.07);
+}
+
+body.qa-platform-active[data-qa-theme='light'] .qa-surface-soft {
+  background: rgba(248, 250, 252, 0.92);
+  border: 1px solid rgba(15, 23, 42, 0.08);
+}
+
+.qa-field,
+.qa-select,
+.qa-textarea {
+  width: 100%;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  background: rgba(255, 255, 255, 0.03);
+  color: hsl(var(--foreground));
+  border-radius: 1rem;
+  transition:
+    border-color 120ms ease,
+    background-color 120ms ease,
+    box-shadow 120ms ease;
+}
+
+.qa-field::placeholder,
+.qa-textarea::placeholder {
+  color: rgba(255, 255, 255, 0.42);
+}
+
+.qa-field:focus,
+.qa-select:focus,
+.qa-textarea:focus {
+  outline: none;
+  border-color: rgba(255, 77, 141, 0.45);
+  box-shadow: 0 0 0 3px rgba(255, 77, 141, 0.12);
+  background: rgba(255, 255, 255, 0.05);
+}
+
+body.qa-platform-active[data-qa-theme='light'] .qa-field,
+body.qa-platform-active[data-qa-theme='light'] .qa-select,
+body.qa-platform-active[data-qa-theme='light'] .qa-textarea {
+  border-color: rgba(15, 23, 42, 0.1);
+  background: rgba(248, 250, 252, 0.88);
+}
+
+body.qa-platform-active[data-qa-theme='light'] .qa-field::placeholder,
+body.qa-platform-active[data-qa-theme='light'] .qa-textarea::placeholder {
+  color: rgba(15, 23, 42, 0.4);
+}
+
+body.qa-platform-active[data-qa-theme='light'] .qa-field:focus,
+body.qa-platform-active[data-qa-theme='light'] .qa-select:focus,
+body.qa-platform-active[data-qa-theme='light'] .qa-textarea:focus {
+  background: rgba(255, 255, 255, 1);
+}
+
+.qa-dropzone {
+  border: 1px dashed rgba(255, 255, 255, 0.16);
+  background:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.04), rgba(255, 255, 255, 0.02)),
+    rgba(255, 255, 255, 0.03);
+}
+
+body.qa-platform-active[data-qa-theme='light'] .qa-dropzone {
+  border: 1px dashed rgba(15, 23, 42, 0.14);
+  background: rgba(248, 250, 252, 0.94);
+}
+
+.qa-quiet-label {
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: hsl(var(--muted-foreground));
+}
+
+.qa-nav-pill {
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  background: rgba(255, 255, 255, 0.03);
+}
+
+body.qa-platform-active[data-qa-theme='light'] .qa-nav-pill {
+  border-color: rgba(15, 23, 42, 0.08);
+  background: rgba(248, 250, 252, 0.88);
+}
+
+.qa-empty-state {
+  border: 1px dashed rgba(255, 255, 255, 0.1);
+  background: rgba(255, 255, 255, 0.02);
+}
+
+body.qa-platform-active[data-qa-theme='light'] .qa-empty-state {
+  border-color: rgba(15, 23, 42, 0.1);
+  background: rgba(248, 250, 252, 0.9);
+}
+
+@keyframes qa-sheen {
+  100% {
+    transform: translateX(100%);
+  }
+}

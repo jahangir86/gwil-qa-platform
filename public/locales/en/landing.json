@@ -1,0 +1,86 @@
+{
+  "hero": {
+    "badge": "GWIL needs you",
+    "title": "Help test Guess What I Like",
+    "highlight": "before bugs reach players",
+    "copy": "GWIL is a social guessing game. Friends pick their Top 3 favorites, guess each other, and compare scores. This QA hub helps testers find tasks, report bugs, and track fixes.",
+    "primaryCta": "Join as tester",
+    "secondaryCta": "See test plans",
+    "pillOne": "Live test plans",
+    "pillTwo": "Real impact",
+    "pillThree": "Global crew"
+  },
+  "demo": {
+    "label": "What you will test",
+    "title": "Fast, playful QA flow",
+    "appCard": "App",
+    "appName": "Guess What I Like",
+    "appLine": "Movies, music, books, invites, scores.",
+    "flowCard": "Flow",
+    "flowOne": "Create a round",
+    "flowTwo": "Share the invite",
+    "flowThree": "Verify the GWIL score",
+    "liveCampaign": "Live test plan",
+    "rowOne": "Testers already in",
+    "rowTwo": "Estimated time",
+    "rowThree": "Platforms"
+  },
+  "stats": {
+    "testers": "Testers registered",
+    "bugs": "Bugs reported",
+    "sessions": "Test sessions completed"
+  },
+  "how": {
+    "title": "How volunteering works",
+    "copy": "Join fast, pick a task, report what happened."
+  },
+  "steps": {
+    "register": {
+      "title": "Register",
+      "copy": "Tell us your devices, skills, and how much time you have."
+    },
+    "pick": {
+      "title": "Pick tasks",
+      "copy": "Choose a test plan that fits your device and test style."
+    },
+    "report": {
+      "title": "Report findings",
+      "copy": "Write clear steps, say what broke, and add proof if you have it."
+    }
+  },
+  "spotlight": {
+    "title": "Tester of the month",
+    "copy": "We spotlight volunteers who move the product forward."
+  },
+  "fame": {
+    "title": "Wall of fame",
+    "copy": "Top contributors helping the team catch real issues.",
+    "fallback": "Fresh tester. Ready to help."
+  },
+  "cta": {
+    "title": "Ready to help ship better builds?",
+    "copy": "Join the QA crew, pick a test plan, and make your first report count.",
+    "button": "Start testing",
+    "pointOneTitle": "Fast to join",
+    "pointOneCopy": "No long setup. You land on your dashboard right away.",
+    "pointTwoTitle": "Clear for beginners",
+    "pointTwoCopy": "Guides and test plans help new testers start without guessing."
+  },
+  "login": {
+    "title": "Log in",
+    "copy": "Use your tester email and password to get back to your dashboard.",
+    "eyebrow": "Real sign-in",
+    "formTitle": "Tester login",
+    "formCopy": "Use the same email and password you used when you joined.",
+    "noAccount": "No account yet?",
+    "noteEyebrow": "What you get",
+    "noteTitle": "Built for real QA work",
+    "noteCopy": "Test plans, bug reports, comments, and tester progress all come from the live backend.",
+    "pointOneTitle": "Real sign-in",
+    "pointOneCopy": "Your account, test plans, and profile are all live.",
+    "pointTwoTitle": "Real bug tracker",
+    "pointTwoCopy": "New bugs, comments, and status changes show up in the app.",
+    "pointThreeTitle": "Real progress",
+    "pointThreeCopy": "Your dashboard updates as work gets picked up, triaged, and fixed."
+  }
+}

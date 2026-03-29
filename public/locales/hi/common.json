@@ -1,0 +1,227 @@
+{
+  "brand": {
+    "name": "GWIL QA",
+    "tagline": "Volunteer tester hub"
+  },
+  "nav": {
+    "dashboard": "Dashboard",
+    "campaigns": "Test plans",
+    "report": "Bug report",
+    "bugs": "Bugs",
+    "leaderboard": "Leaderboard",
+    "learning": "Learning",
+    "admin": "Admin",
+    "profile": "Profile"
+  },
+  "actions": {
+    "switchLanguage": "Language बदलो",
+    "toggleTheme": "Theme बदलो",
+    "login": "Log in",
+    "logout": "Log out",
+    "join": "Tester बनो",
+    "viewAll": "सब देखो",
+    "pickUp": "Pick up",
+    "back": "Back",
+    "next": "Next",
+    "finish": "Setup पूरा करो",
+    "saveDraft": "Draft save करो",
+    "save": "Save",
+    "saving": "Log in हो रहा है..."
+  },
+  "labels": {
+    "email": "Email",
+    "password": "Password",
+    "confirmPassword": "Confirm password",
+    "fullName": "पूरा नाम",
+    "displayName": "Display name",
+    "country": "Country",
+    "language": "Language",
+    "experienceLevel": "Experience level",
+    "testingTypes": "Testing types",
+    "devices": "Devices",
+    "tools": "Tools",
+    "profileLinks": "Profile links",
+    "hoursPerWeek": "Hours per week",
+    "timezone": "Time zone",
+    "emailDigest": "Email और push",
+    "xp": "XP",
+    "bugs": "Bugs",
+    "testsCompleted": "Tests completed",
+    "sessionsLogged": "Sessions logged",
+    "streakDays": "Streak days",
+    "testerFallback": "Tester",
+    "adminFallback": "Admin"
+  },
+  "priority": {
+    "critical": "Critical",
+    "high": "High",
+    "medium": "Medium",
+    "low": "Low"
+  },
+  "platforms": {
+    "ios": "iOS",
+    "android": "Android",
+    "web": "Web"
+  },
+  "experience": {
+    "beginner": "Beginner",
+    "intermediate": "Intermediate",
+    "advanced": "Advanced",
+    "professional": "Professional QA"
+  },
+  "testingTypes": {
+    "manual_functional": "Manual functional testing",
+    "ui_ux": "UI और UX review",
+    "exploratory": "Exploratory testing",
+    "regression": "Regression testing",
+    "accessibility": "Accessibility testing",
+    "performance": "Performance testing",
+    "security": "Security testing",
+    "api": "API testing",
+    "automation": "Automation testing",
+    "localization": "Localization testing",
+    "cross_browser": "Cross-browser testing",
+    "mobile_device": "Mobile device testing",
+    "network_conditions": "Network condition testing"
+  },
+  "devices": {
+    "iphone_older": "iPhone, iPhone 12 से पुराना",
+    "iphone_mid": "iPhone 12-14",
+    "iphone_latest": "iPhone 15 या नया",
+    "android_budget": "Android phone, budget",
+    "android_mid": "Android phone, mid-range",
+    "android_flagship": "Android phone, flagship",
+    "tablet": "iPad या Android tablet",
+    "desktop_windows": "Desktop, Windows",
+    "desktop_macos": "Desktop, macOS",
+    "desktop_linux": "Desktop, Linux",
+    "desktop_chromeos": "Desktop, ChromeOS",
+    "browser_chrome": "Chrome",
+    "browser_safari": "Safari",
+    "browser_firefox": "Firefox",
+    "browser_edge": "Edge",
+    "browser_arc": "Arc",
+    "browser_brave": "Brave",
+    "browser_samsung": "Samsung Internet"
+  },
+  "tools": {
+    "selenium": "Selenium",
+    "cypress": "Cypress",
+    "playwright": "Playwright",
+    "appium": "Appium",
+    "postman": "Postman",
+    "insomnia": "Insomnia",
+    "charles": "Charles Proxy",
+    "mitmproxy": "mitmproxy",
+    "browserstack": "BrowserStack",
+    "lambdatest": "LambdaTest",
+    "jira": "Jira",
+    "linear": "Linear",
+    "github_issues": "GitHub Issues",
+    "screen_recording": "Screen recording tools"
+  },
+  "availability": {
+    "1-2": "1 से 2 घंटे",
+    "3-5": "3 से 5 घंटे",
+    "5-10": "5 से 10 घंटे",
+    "10+": "10+ घंटे"
+  },
+  "notificationPrefs": {
+    "daily": "Daily digest",
+    "weekly": "Weekly digest",
+    "realtime": "Real-time alerts"
+  },
+  "severity": {
+    "blocker": "Blocker",
+    "critical": "Critical",
+    "major": "Major",
+    "minor": "Minor",
+    "cosmetic": "Cosmetic",
+    "suggestion": "Suggestion"
+  },
+  "categories": {
+    "game_flow": "Game flow",
+    "scoring": "Scoring",
+    "ui_ux": "UI और UX",
+    "performance": "Performance",
+    "crash": "Crash",
+    "localization": "Localization",
+    "security": "Security",
+    "accessibility": "Accessibility",
+    "other": "Other"
+  },
+  "reproducibility": {
+    "always": "Always",
+    "sometimes": "Sometimes",
+    "rare": "Rare",
+    "once": "Once"
+  },
+  "taskStatus": {
+    "not_started": "Not started",
+    "in_progress": "In progress",
+    "submitted": "Submitted",
+    "reviewed": "Reviewed",
+    "accepted": "Accepted",
+    "rejected": "Rejected"
+  },
+  "testResultStatus": {
+    "pass": "Pass",
+    "fail": "Fail",
+    "blocked": "Blocked",
+    "skipped": "Skipped"
+  },
+  "bugStatus": {
+    "new": "New",
+    "triaged": "Triaged",
+    "in_progress": "In progress",
+    "fixed": "Fixed",
+    "verified": "Verified",
+    "closed": "Closed",
+    "wont_fix": "Won't fix",
+    "duplicate": "Duplicate",
+    "cannot_reproduce": "Cannot reproduce"
+  },
+  "levels": {
+    "newbie": "Newbie",
+    "bug_spotter": "Bug spotter",
+    "qa_explorer": "QA explorer",
+    "test_ninja": "Test ninja",
+    "bug_slayer": "Bug slayer",
+    "qa_legend": "QA legend"
+  },
+  "badges": {
+    "first_blood": "First blood",
+    "sharp_eye": "Sharp eye",
+    "blocker_buster": "Blocker buster",
+    "polyglot": "Polyglot",
+    "cross_platform": "Cross-platform",
+    "speed_demon": "Speed demon",
+    "streak_master": "Streak master",
+    "security_hawk": "Security hawk",
+    "a11y_champion": "A11y champion",
+    "team_player": "Team player",
+    "centurion": "Centurion",
+    "og_tester": "OG tester"
+  },
+  "messages": {
+    "loginFailed": "Log in नहीं हुआ। Details check करो और फिर try करो।",
+    "saveFailed": "अभी save नहीं हुआ। Connection check करो और फिर try करो।",
+    "passwordMismatch": "Passwords अभी match नहीं कर रहे।",
+    "authNeedsConfirmation": "Account बन गया। अगर Supabase में email confirmation on है, तो sign-in पूरा करने के लिए email check करो।",
+    "liveConnected": "Live backend",
+    "backendMissing": "Setup needed",
+    "supabaseMissing": "Supabase env vars missing हैं। QA platform live करने के लिए VITE_SUPABASE_URL और VITE_SUPABASE_ANON_KEY जोड़ो।",
+    "loadingPlatform": "QA platform load हो रहा है।",
+    "finishingProfile": "तुम्हारा tester profile finish हो रहा है।",
+    "authRestoreFailed": "तुम्हारा session restore नहीं हुआ। Page refresh करो और फिर try करो।",
+    "supabaseNotConfigured": "Supabase अभी configured नहीं है।",
+    "dataLoadFailed": "QA platform data load नहीं हुई।",
+    "dataLoadTimeout": "QA platform बहुत देर ले रही है। Page refresh करो और फिर try करो।",
+    "mustLoginToReport": "Bug report करने से पहले log in करो।",
+    "attachmentsUploadFailed": "Bug attachments upload नहीं हुए।",
+    "noActiveTester": "कोई active tester profile नहीं है।",
+    "mustLoginFirst": "पहले log in करो।",
+    "emptyComment": "Comment खाली है।",
+    "adminOnly": "Admin access चाहिए।"
+  }
+}

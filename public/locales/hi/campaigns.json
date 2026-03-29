@@ -1,0 +1,76 @@
+{
+  "page": {
+    "title": "Test plans",
+    "copy": "Ready QA work. एक plan उठाओ, steps follow करो, result log करो."
+  },
+  "filters": {
+    "title": "Filters",
+    "copy": "अपने device और testing style के हिसाब से test plans ढूँढो।",
+    "allPlatforms": "All platforms",
+    "allPriorities": "All priorities",
+    "allTypes": "All testing types"
+  },
+  "list": {
+    "title": "Open test plans",
+    "copy": "जो अभी ready है और तुरंत शुरू हो सकता है।",
+    "deadline": "Deadline",
+    "testers": "Testers",
+    "estimate": "Estimate",
+    "empty": "इन filters के लिए अभी कोई test plan नहीं है।"
+  },
+  "builder": {
+    "title": "Test plan builder",
+    "copy": "Admin only. Dashboard छोड़े बिना नया test plan बनाओ।",
+    "fields": {
+      "titleEn": "Title, English",
+      "titleRu": "Title, Russian",
+      "titleHi": "Title, Hindi",
+      "descriptionEn": "Description, English",
+      "appVersion": "App version"
+    },
+    "action": "Test plan बनाओ",
+    "created": "Test plan बन गया।"
+  },
+  "runner": {
+    "title": "Test plan run",
+    "copy": "Cases चलाओ, हर result save करो, फिर run submit करो।",
+    "back": "Test plans पर वापस",
+    "missingTitle": "Test plan नहीं मिला",
+    "missingCopy": "यह test plan नहीं मिला। वापस जाओ और दूसरा चुनो।",
+    "testCasesTitle": "Test cases",
+    "testCasesCopy": "हर case चलाओ और result log करो।",
+    "summaryTitle": "Run summary",
+    "summaryCopy": "Progress track करो और finish होने पर submit करो।",
+    "progressLabel": "Progress",
+    "completion": "{{done}} of {{total}} cases saved",
+    "assignmentStatus": "Task status",
+    "platforms": "Platforms",
+    "testingTypes": "Testing types",
+    "notes": "Run notes",
+    "notesPlaceholder": "Blockers, edge cases, या dev team को जो जानना चाहिए वह लिखो।",
+    "expected": "Expected result",
+    "actual": "Your notes",
+    "actualPlaceholder": "इस case को चलाने पर क्या हुआ?",
+    "resultStatus": "Result",
+    "caseNumber": "Case {{number}}",
+    "saveResult": "Result save करो",
+    "updateResult": "Result update करो",
+    "saving": "Save हो रहा है",
+    "submit": "Test plan submit करो",
+    "submitting": "Submit हो रहा है",
+    "reportBug": "Bug report करो",
+    "start": "Run शुरू करो",
+    "starting": "Start हो रहा है",
+    "resume": "Run resume करो",
+    "picking": "Pick up हो रहा है",
+    "noDeadline": "No deadline",
+    "emptyCases": "अभी test cases नहीं हैं। Exploratory coverage के लिए run notes और bug reports use करो।",
+    "locked": "यह run lock है क्योंकि इसे review किया जा चुका है।",
+    "messages": {
+      "picked": "Test plan तुम्हारे tasks में add हो गया।",
+      "started": "Run शुरू हो गई। अब हर case log करो।",
+      "saved": "Result save हो गया।",
+      "submitted": "Test plan review के लिए submit हो गया।"
+    }
+  }
+}

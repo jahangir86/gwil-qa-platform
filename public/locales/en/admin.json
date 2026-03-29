@@ -1,0 +1,26 @@
+{
+  "page": {
+    "title": "Admin panel",
+    "copy": "See platform health, bug flow, and tester activity in one place."
+  },
+  "metrics": {
+    "totalTesters": "Total testers",
+    "activeThisWeek": "Active this week",
+    "totalBugs": "Total bugs",
+    "activeCampaigns": "Open test plans"
+  },
+  "charts": {
+    "bugsOverTime": "Bugs over time",
+    "bugsOverTimeCopy": "A simple pulse check for discovery rate across the week.",
+    "severityBreakdown": "Severity breakdown",
+    "severityBreakdownCopy": "How the current bug pool stacks up by severity."
+  },
+  "triage": {
+    "title": "Bug triage",
+    "copy": "Recent reports that need confirmation, assignment, or a status push."
+  },
+  "testers": {
+    "title": "Tester management",
+    "copy": "Current volunteer pool, level, and region."
+  }
+}

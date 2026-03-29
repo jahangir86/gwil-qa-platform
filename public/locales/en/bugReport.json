@@ -1,0 +1,83 @@
+{
+  "page": {
+    "title": "Report a bug",
+    "copy": "Keep it clear. Say what broke, how to reproduce it, and what you expected."
+  },
+  "form": {
+    "title": "Quick bug report",
+    "copy": "Use a clear title, exact steps, and plain language."
+  },
+  "fields": {
+    "title": "Title",
+    "severity": "Severity",
+    "platform": "Platform",
+    "appVersion": "App version",
+    "category": "Category",
+    "steps": "Steps to reproduce",
+    "expectedResult": "Expected result",
+    "actualResult": "Actual result",
+    "reproducibility": "Reproducibility",
+    "tags": "Tags",
+    "device": "Device info",
+    "network": "Network",
+    "attachments": "Attachments",
+    "consoleLog": "Console log"
+  },
+  "hints": {
+    "attachments": "PNG, JPG, MP4, MOV, WEBM. You can also paste a screenshot."
+  },
+  "placeholders": {
+    "step": "Step {{number}}",
+    "tags": "score, regression, web",
+    "device": "iPhone 15 Pro, Pixel 8, MacBook Air",
+    "network": "WiFi, cellular, slow 3G",
+    "networkDefault": "WiFi",
+    "networkOffline": "Offline"
+  },
+  "actions": {
+    "addStep": "Add step",
+    "submit": "Submit bug"
+  },
+  "messages": {
+    "offlineSaved": "Offline right now. Your bug is saved and will sync when you are back online.",
+    "submitted": "Bug reported! Nice catch.",
+    "savedDraft": "Draft saved."
+  },
+  "similar": {
+    "title": "Similar bugs",
+    "copy": "Check this first so you do not file the same bug twice.",
+    "empty": "No close matches yet. This looks new."
+  },
+  "linkedRun": {
+    "title": "Linked test run",
+    "copy": "This bug report is attached to a test plan run.",
+    "campaign": "Test plan",
+    "testCase": "Test case"
+  },
+  "tips": {
+    "title": "Quick quality tips",
+    "one": "Name the screen or flow in the title.",
+    "two": "Report one issue at a time.",
+    "three": "If it is flaky, say how often it happens."
+  },
+  "list": {
+    "title": "Bug tracker",
+    "copy": "Filter, review, and discuss bug reports.",
+    "filtersTitle": "Filters",
+    "filtersCopy": "Narrow by severity, platform, category, or status.",
+    "allSeverity": "All severity",
+    "allPlatforms": "All platforms",
+    "allCategories": "All categories",
+    "allStatuses": "All statuses",
+    "bugsTitle": "Bug list",
+    "bugsCopy": "Newest reports, easy to scan.",
+    "detailCopy": "Steps, expected result, actual result, and comments."
+  },
+  "comments": {
+    "title": "Comment thread",
+    "pinned": "Pinned",
+    "placeholder": "Add extra context, repro notes, or verification details.",
+    "action": "Post comment",
+    "posted": "Comment posted."
+  }
+}

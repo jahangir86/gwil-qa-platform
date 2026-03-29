@@ -1,0 +1,76 @@
+{
+  "page": {
+    "title": "Test plans",
+    "copy": "Ready QA work. Pick one, follow the steps, log what happened."
+  },
+  "filters": {
+    "title": "Filters",
+    "copy": "Find test plans that fit your device and test style.",
+    "allPlatforms": "All platforms",
+    "allPriorities": "All priorities",
+    "allTypes": "All testing types"
+  },
+  "list": {
+    "title": "Open test plans",
+    "copy": "Everything ready right now.",
+    "deadline": "Deadline",
+    "testers": "Testers",
+    "estimate": "Estimate",
+    "empty": "No test plans match these filters right now."
+  },
+  "builder": {
+    "title": "Test plan builder",
+    "copy": "Admin only. Create a new test plan fast.",
+    "fields": {
+      "titleEn": "Title, English",
+      "titleRu": "Title, Russian",
+      "titleHi": "Title, Hindi",
+      "descriptionEn": "Description, English",
+      "appVersion": "App version"
+    },
+    "action": "Create test plan",
+    "created": "Test plan created."
+  },
+  "runner": {
+    "title": "Run test plan",
+    "copy": "Work through the cases, save each result, then submit the run.",
+    "back": "Back to test plans",
+    "missingTitle": "Test plan not found",
+    "missingCopy": "This test plan could not be found. Go back and pick another one.",
+    "testCasesTitle": "Test cases",
+    "testCasesCopy": "Work through each case and log the result.",
+    "summaryTitle": "Run summary",
+    "summaryCopy": "Track progress and submit when you are done.",
+    "progressLabel": "Progress",
+    "completion": "{{done}} of {{total}} cases saved",
+    "assignmentStatus": "Task status",
+    "platforms": "Platforms",
+    "testingTypes": "Testing types",
+    "notes": "Run notes",
+    "notesPlaceholder": "Add blockers, edge cases, or anything the dev team should know.",
+    "expected": "Expected result",
+    "actual": "Your notes",
+    "actualPlaceholder": "What happened when you ran this case?",
+    "resultStatus": "Result",
+    "caseNumber": "Case {{number}}",
+    "saveResult": "Save result",
+    "updateResult": "Update result",
+    "saving": "Saving",
+    "submit": "Submit test plan",
+    "submitting": "Submitting",
+    "reportBug": "Report a bug",
+    "start": "Start run",
+    "starting": "Starting",
+    "resume": "Resume run",
+    "picking": "Picking up",
+    "noDeadline": "No deadline",
+    "emptyCases": "No test cases yet. Use run notes and bug reports for exploratory coverage.",
+    "locked": "This run is locked because it has already been reviewed.",
+    "messages": {
+      "picked": "Test plan added to your tasks.",
+      "started": "Run started. Log each case as you go.",
+      "saved": "Result saved.",
+      "submitted": "Test plan submitted for review."
+    }
+  }
+}

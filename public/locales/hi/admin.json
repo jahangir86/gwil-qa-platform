@@ -1,0 +1,26 @@
+{
+  "page": {
+    "title": "Admin panel",
+    "copy": "Platform health, bug flow और tester activity एक ही जगह देखो।"
+  },
+  "metrics": {
+    "totalTesters": "Total testers",
+    "activeThisWeek": "Active this week",
+    "totalBugs": "Total bugs",
+    "activeCampaigns": "Open test plans"
+  },
+  "charts": {
+    "bugsOverTime": "Bugs over time",
+    "bugsOverTimeCopy": "पूरे हफ्ते discovery rate का quick pulse check.",
+    "severityBreakdown": "Severity breakdown",
+    "severityBreakdownCopy": "Current bug pool severity के हिसाब से कैसा दिख रहा है।"
+  },
+  "triage": {
+    "title": "Bug triage",
+    "copy": "Recent reports जिन्हें confirmation, assignment या status push चाहिए।"
+  },
+  "testers": {
+    "title": "Tester management",
+    "copy": "Current volunteer pool, level और region."
+  }
+}

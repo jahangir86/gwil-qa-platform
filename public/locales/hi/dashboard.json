@@ -1,0 +1,209 @@
+{
+  "register": {
+    "title": "GWIL QA crew join करो",
+    "copy": "तीन steps, कोई boring form wall नहीं, और सीधा तुम्हारे dashboard पर landing.",
+    "eyebrow": "Real onboarding",
+    "linksPlaceholder": "GitHub\nLinkedIn\nPortfolio",
+    "steps": {
+      "0": {
+        "title": "Step 1, पहचान",
+        "copy": "बताओ तुम कौन हो, कहाँ हो, और किस language में comfortable हो।"
+      },
+      "1": {
+        "title": "Step 2, experience और devices",
+        "copy": "जो testing work तुम कर सकते हो और जिन devices पर cover कर सकते हो, वो चुनो।"
+      },
+      "2": {
+        "title": "Step 3, availability",
+        "copy": "Weekly time, time zone और हमें तुम्हें कैसे ping करना है, ये set करो।"
+      }
+    }
+  },
+  "home": {
+    "title": "Welcome back, {{name}}",
+    "copy": "तुम्हारा next test plan, current streak, और community activity सब यहीं है।",
+    "verifyReminder": "तुम्हारा email अभी verify नहीं हुआ। Testing अभी भी कर सकते हो, verify बाद में कर लेना।"
+  },
+  "profile": {
+    "title": "Tester profile card",
+    "copy": "तुम्हारा level, XP, badges और current momentum.",
+    "progress": "{{level}} तक {{points}} XP बाकी",
+    "maxLevel": "तुम top level पर पहुँच गए। Bugs पकड़ते रहो।"
+  },
+  "announcements": {
+    "title": "Announcements",
+    "copy": "GWIL dev team के pinned updates.",
+    "types": {
+      "release": "New release",
+      "campaign_launch": "New test plan",
+      "bug_fix": "Bug fix",
+      "shoutout": "Shoutout",
+      "general": "General"
+    }
+  },
+  "campaigns": {
+    "title": "Open test plans",
+    "copy": "जो test plan तुम्हारे devices और vibe से match करे, वो उठाओ।",
+    "testersJoined": "testers already on it"
+  },
+  "presence": {
+    "title": "अभी कौन online है",
+    "copy": "देखो crew में कौन अभी test कर रहा है।"
+  },
+  "tasks": {
+    "title": "My active tasks",
+    "copy": "Open tasks, test steps और quick result logging.",
+    "empty": "अभी कोई active task नहीं है। Test plan उठाओ और शुरू हो जाओ।",
+    "logResults": "Run खोलो",
+    "testCases": "{{count}} test cases"
+  },
+  "activity": {
+    "title": "Recent activity",
+    "copy": "Bugs, test plans और confirmations की fresh movement.",
+    "bugReported": "{{name}} ने अभी bug report किया, {{bug}}",
+    "taskSubmitted": "{{name}} ने {{campaign}} के results submit किए",
+    "bugFixed": "Bug fixed, {{bug}}",
+    "campaignLaunched": "New test plan launched, {{campaign}}",
+    "generic": "Fresh activity अभी आई है।"
+  },
+  "tutorial": {
+    "badge": "Quick tour",
+    "next": "Next tip",
+    "finish": "Testing शुरू करो",
+    "steps": {
+      "overview": {
+        "title": "यह dashboard तुम्हारा QA home base है",
+        "body": "XP, badges और तुम्हारे devices के हिसाब से test plans पर नज़र रखो।"
+      },
+      "campaigns": {
+        "title": "अपने setup के हिसाब से test plan उठाओ",
+        "body": "Platform, language और test type से filter करो। वही उठाओ जो सच में run कर सकते हो।"
+      },
+      "bugs": {
+        "title": "Bug report करना सबसे बड़ा move है",
+        "body": "Strong title, साफ steps और screenshot, dev team का बहुत time बचाते हैं।"
+      },
+      "leaderboard": {
+        "title": "Leaderboard motivation के लिए है, ego के लिए नहीं",
+        "body": "XP, streak और country के हिसाब से progress दिखती है, पर tone collaborative रहती है।"
+      },
+      "learning": {
+        "title": "Learning center beginners को जल्दी ramp कराता है",
+        "body": "अगर तुम नए हो, पहले यह देखो, फिर tough test plan उठाओ।"
+      }
+    }
+  },
+  "leaderboard": {
+    "title": "Leaderboard",
+    "copy": "उन testers को celebrate करो जो इस हफ्ते और overall सबसे बड़ा फर्क ला रहे हैं।",
+    "tabs": {
+      "global": "Global",
+      "weekly": "Weekly",
+      "country": "By country"
+    }
+  },
+  "profilePage": {
+    "title": "Profile और badges",
+    "copy": "अपना tester profile, अपना काम, और updates एक जगह manage करो।",
+    "tabs": {
+      "overview": "Overview",
+      "contributions": "My work",
+      "notifications": "Notifications"
+    },
+    "identityTitle": "Identity",
+    "identityCopy": "Basic profile details जो test plans और bug reports में दिखती हैं।",
+    "badgesTitle": "Badges और settings",
+    "badgesCopy": "तुम्हारे earned badges, language और region.",
+    "emptyBadges": "अभी कोई badge नहीं है। पहला bug या पहला finished run यह बदल देगा।",
+    "stats": {
+      "cases": "Cases logged",
+      "comments": "Comments",
+      "unread": "Unread"
+    },
+    "messages": {
+      "profileSaved": "Profile save हो गया।",
+      "notificationsSaved": "Notification settings save हो गईं।",
+      "notificationsRead": "सब कुछ read mark हो गया।"
+    },
+    "openWorkTitle": "Open work",
+    "openWorkCopy": "वो test plans जो अभी भी तुम्हारे पास in progress हैं।",
+    "emptyWork": "अभी कोई open test plan work नहीं है।",
+    "contributionsTitle": "Recent contributions",
+    "contributionsCopy": "तुम्हारे latest bugs, test results, comments और XP changes।",
+    "emptyContributions": "अभी कोई contribution history नहीं है। Test plan उठाओ या bug report करो।",
+    "openItem": "Open",
+    "notificationSettingsTitle": "Notification settings",
+    "notificationSettingsCopy": "Choose करो कि email और browser updates कितनी बार चाहिए।",
+    "emailUpdates": "Email updates",
+    "pushUpdates": "Browser updates",
+    "saveNotifications": "Notification settings save करो",
+    "inboxTitle": "Inbox",
+    "inboxCopy": "Status changes, comments और test plan updates यहाँ आते हैं।",
+    "markAllRead": "सब read mark करो",
+    "markRead": "Read mark करो",
+    "read": "Read",
+    "unread": "Unread",
+    "emptyNotifications": "अभी कुछ नया नहीं है।",
+    "feed": {
+      "types": {
+        "bug": "Bug report",
+        "comment": "Comment",
+        "result": "Test result",
+        "xp": "XP"
+      },
+      "bugMeta": "{{severity}} bug, {{status}}",
+      "commentMeta": "Extra context जोड़ा",
+      "resultMeta": "{{status}} in {{campaign}}",
+      "fallbackTarget": "Untitled item"
+    },
+    "xpEvents": {
+      "register": "QA crew join की",
+      "bug_reported": "Bug report किया",
+      "critical_bug_reported": "Critical bug report किया",
+      "bug_confirmed": "Bug confirm हुई",
+      "test_result": "Test result save किया",
+      "helpful_comment": "Helpful comment",
+      "default": "XP update"
+    }
+  },
+  "learning": {
+    "title": "Learning center",
+    "copy": "Short और practical guides, ताकि बेहतर bugs लिखो और बेहतर sessions चलाओ।",
+    "guidesTitle": "Starter guides",
+    "guidesCopy": "एक बार पढ़ो, तुरंत sharper test करो।",
+    "guides": {
+      "goodBug": {
+        "title": "Good bug report कैसे लिखें",
+        "copy": "पहले impact बताओ, फिर repro steps को crystal clear रखो।",
+        "pointOne": "Title में broken चीज़ और screen दोनों नाम से लिखो।",
+        "pointTwo": "Exact steps लिखो, vague summary नहीं।",
+        "pointThree": "Expected और actual result को plain language में दिखाओ।"
+      },
+      "exploratory": {
+        "title": "Exploratory testing कैसे करें",
+        "copy": "Flow के साथ intention रखो, फिर edges पर धक्का दो।",
+        "pointOne": "Session शुरू करने से पहले goal set करो।",
+        "pointTwo": "Interruptions, slow network और weird inputs try करो।",
+        "pointThree": "Bug fresh हो तब quick notes लिखो।"
+      },
+      "mobile": {
+        "title": "Mobile testing, quick tips",
+        "copy": "Small screens और rough network सच जल्दी दिखाते हैं।",
+        "pointOne": "One-handed reach और tap targets check करो।",
+        "pointTwo": "App switch और reconnect के बाद behavior देखो।",
+        "pointThree": "Tricky repro के लिए short screen recording रखो।"
+      },
+      "automation": {
+        "title": "GWIL के लिए automation कैसे शुरू करें",
+        "copy": "पहले एक smoke path cover करो, फिर धीरे-धीरे बढ़ाओ।",
+        "pointOne": "Signup, create round और finish round से शुरू करो।",
+        "pointTwo": "Stable selectors use करो।",
+        "pointThree": "Fail होने पर logs और screenshots attach करो।"
+      }
+    },
+    "automationTitle": "Automation tester support",
+    "automationCopy": "Starter scripts और CI notes, live test plans के पास ही रहते हैं।",
+    "docsTitle": "Base URL और docs",
+    "docsCopy": "Smoke tests को public web app पर point करो, फिर deep links और mobile checks जोड़ो।"
+  }
+}

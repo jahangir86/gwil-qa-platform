@@ -1,0 +1,86 @@
+{
+  "hero": {
+    "badge": "GWIL को तुम्हारी ज़रूरत है",
+    "title": "Guess What I Like को बनाओ",
+    "highlight": "faster, smoother, और bug-free",
+    "copy": "GWIL एक social guessing game है जहाँ दोस्त अपना Top 3 चुनते हैं, एक-दूसरे के picks guess करते हैं, और देखते हैं कि वे कितना अच्छा जानते हैं। अब हमें दुनिया भर के volunteer testers चाहिए।",
+    "primaryCta": "Tester बनो",
+    "secondaryCta": "Test plans देखो",
+    "pillOne": "Live test plans",
+    "pillTwo": "Real impact",
+    "pillThree": "Global crew"
+  },
+  "demo": {
+    "label": "क्या test करना है",
+    "title": "Fast और playful QA flow",
+    "appCard": "App",
+    "appName": "Guess What I Like",
+    "appLine": "Movies, music, books, invites, scores.",
+    "flowCard": "Flow",
+    "flowOne": "Round बनाओ",
+    "flowTwo": "Invite share करो",
+    "flowThree": "GWIL score verify करो",
+    "liveCampaign": "Live test plan",
+    "rowOne": "Testers already in",
+    "rowTwo": "Estimated time",
+    "rowThree": "Platforms"
+  },
+  "stats": {
+    "testers": "Registered testers",
+    "bugs": "Reported bugs",
+    "sessions": "Completed test sessions"
+  },
+  "how": {
+    "title": "Volunteering कैसे काम करता है",
+    "copy": "Fast register करो, सही task उठाओ, जो मिला वो report करो।"
+  },
+  "steps": {
+    "register": {
+      "title": "Register",
+      "copy": "अपने devices, skills और available time बताओ।"
+    },
+    "pick": {
+      "title": "Tasks उठाओ",
+      "copy": "अपने language, platform और testing style के हिसाब से test plan चुनो।"
+    },
+    "report": {
+      "title": "Findings भेजो",
+      "copy": "एक मिनट से कम में bug या pass result भेज दो।"
+    }
+  },
+  "spotlight": {
+    "title": "Tester of the month",
+    "copy": "यहाँ वो लोग दिखते हैं जो product को सच में आगे धकेलते हैं।"
+  },
+  "fame": {
+    "title": "Wall of fame",
+    "copy": "Top contributors, biggest finds, और वो crew जो GWIL को बेहतर बना रही है।",
+    "fallback": "Fresh tester. मदद के लिए ready."
+  },
+  "cta": {
+    "title": "Ready हो better builds ship कराने के लिए?",
+    "copy": "QA crew join करो, पहला test plan उठाओ, और अपना impact live देखो।",
+    "button": "Testing शुरू करो",
+    "pointOneTitle": "90 seconds से कम में join",
+    "pointOneCopy": "No email gate. No giant form wall. सीधे dashboard.",
+    "pointTwoTitle": "Beginners welcome",
+    "pointTwoCopy": "Guides, examples और test plans हैं, ताकि पहली QA run भी आसान लगे।"
+  },
+  "login": {
+    "title": "Log in करो और testing पर लौटो",
+    "copy": "अपना tester email और password use करके platform में वापस आओ।",
+    "eyebrow": "Real sign-in",
+    "formTitle": "Tester login",
+    "formCopy": "Tester signup में जो credentials बनाए थे, वही यहाँ use करो।",
+    "noAccount": "अभी account नहीं है?",
+    "noteEyebrow": "What you get",
+    "noteTitle": "यह platform real QA work के लिए है",
+    "noteCopy": "यहाँ real test plans, real bug intake, और real community flow है।",
+    "pointOneTitle": "Real auth",
+    "pointOneCopy": "Supabase first day से sign-in और session संभालता है।",
+    "pointTwoTitle": "Real collaboration",
+    "pointTwoCopy": "Bugs, comments और test plans सीधे database से आते हैं।",
+    "pointThreeTitle": "Real momentum",
+    "pointThreeCopy": "जब team triage, fix और launch करती है, dashboard भी साथ बदलता है।"
+  }
+}

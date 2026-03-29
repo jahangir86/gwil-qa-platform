@@ -1,0 +1,227 @@
+{
+  "brand": {
+    "name": "GWIL QA",
+    "tagline": "Test hub for GWIL"
+  },
+  "nav": {
+    "dashboard": "Dashboard",
+    "campaigns": "Test plans",
+    "report": "Report bug",
+    "bugs": "Bug tracker",
+    "leaderboard": "Leaderboard",
+    "learning": "Guides",
+    "admin": "Admin",
+    "profile": "Profile"
+  },
+  "actions": {
+    "switchLanguage": "Switch language",
+    "toggleTheme": "Toggle theme",
+    "login": "Log in",
+    "logout": "Log out",
+    "join": "Join as tester",
+    "viewAll": "View all",
+    "pickUp": "Pick up",
+    "back": "Back",
+    "next": "Next",
+    "finish": "Finish setup",
+    "saveDraft": "Save draft",
+    "save": "Save",
+    "saving": "Logging in..."
+  },
+  "labels": {
+    "email": "Email",
+    "password": "Password",
+    "confirmPassword": "Confirm password",
+    "fullName": "Full name",
+    "displayName": "Display name",
+    "country": "Country",
+    "language": "Language",
+    "experienceLevel": "Experience level",
+    "testingTypes": "Testing types",
+    "devices": "Devices",
+    "tools": "Tools",
+    "profileLinks": "Profile links",
+    "hoursPerWeek": "Hours per week",
+    "timezone": "Time zone",
+    "emailDigest": "Email and push",
+    "xp": "XP",
+    "bugs": "Bugs",
+    "testsCompleted": "Tests done",
+    "sessionsLogged": "Tasks picked",
+    "streakDays": "Streak",
+    "testerFallback": "Tester",
+    "adminFallback": "Admin"
+  },
+  "priority": {
+    "critical": "Critical",
+    "high": "High",
+    "medium": "Medium",
+    "low": "Low"
+  },
+  "platforms": {
+    "ios": "iOS",
+    "android": "Android",
+    "web": "Web"
+  },
+  "experience": {
+    "beginner": "Beginner",
+    "intermediate": "Intermediate",
+    "advanced": "Advanced",
+    "professional": "Professional QA"
+  },
+  "testingTypes": {
+    "manual_functional": "Manual functional testing",
+    "ui_ux": "UI and UX review",
+    "exploratory": "Exploratory testing",
+    "regression": "Regression testing",
+    "accessibility": "Accessibility testing",
+    "performance": "Performance testing",
+    "security": "Security testing",
+    "api": "API testing",
+    "automation": "Automation testing",
+    "localization": "Localization testing",
+    "cross_browser": "Cross-browser testing",
+    "mobile_device": "Mobile device testing",
+    "network_conditions": "Network condition testing"
+  },
+  "devices": {
+    "iphone_older": "iPhone, older than iPhone 12",
+    "iphone_mid": "iPhone 12 to 14",
+    "iphone_latest": "iPhone 15 or newer",
+    "android_budget": "Android phone, budget",
+    "android_mid": "Android phone, mid-range",
+    "android_flagship": "Android phone, flagship",
+    "tablet": "iPad or Android tablet",
+    "desktop_windows": "Desktop, Windows",
+    "desktop_macos": "Desktop, macOS",
+    "desktop_linux": "Desktop, Linux",
+    "desktop_chromeos": "Desktop, ChromeOS",
+    "browser_chrome": "Chrome",
+    "browser_safari": "Safari",
+    "browser_firefox": "Firefox",
+    "browser_edge": "Edge",
+    "browser_arc": "Arc",
+    "browser_brave": "Brave",
+    "browser_samsung": "Samsung Internet"
+  },
+  "tools": {
+    "selenium": "Selenium",
+    "cypress": "Cypress",
+    "playwright": "Playwright",
+    "appium": "Appium",
+    "postman": "Postman",
+    "insomnia": "Insomnia",
+    "charles": "Charles Proxy",
+    "mitmproxy": "mitmproxy",
+    "browserstack": "BrowserStack",
+    "lambdatest": "LambdaTest",
+    "jira": "Jira",
+    "linear": "Linear",
+    "github_issues": "GitHub Issues",
+    "screen_recording": "Screen recording tools"
+  },
+  "availability": {
+    "1-2": "1 to 2 hours",
+    "3-5": "3 to 5 hours",
+    "5-10": "5 to 10 hours",
+    "10+": "10+ hours"
+  },
+  "notificationPrefs": {
+    "daily": "Daily digest",
+    "weekly": "Weekly digest",
+    "realtime": "Real-time alerts"
+  },
+  "severity": {
+    "blocker": "Blocker",
+    "critical": "Critical",
+    "major": "Major",
+    "minor": "Minor",
+    "cosmetic": "Cosmetic",
+    "suggestion": "Suggestion"
+  },
+  "categories": {
+    "game_flow": "Game flow",
+    "scoring": "Scoring",
+    "ui_ux": "UI and UX",
+    "performance": "Performance",
+    "crash": "Crash",
+    "localization": "Localization",
+    "security": "Security",
+    "accessibility": "Accessibility",
+    "other": "Other"
+  },
+  "reproducibility": {
+    "always": "Always",
+    "sometimes": "Sometimes",
+    "rare": "Rare",
+    "once": "Once"
+  },
+  "taskStatus": {
+    "not_started": "Not started",
+    "in_progress": "In progress",
+    "submitted": "Submitted",
+    "reviewed": "Reviewed",
+    "accepted": "Accepted",
+    "rejected": "Rejected"
+  },
+  "testResultStatus": {
+    "pass": "Pass",
+    "fail": "Fail",
+    "blocked": "Blocked",
+    "skipped": "Skipped"
+  },
+  "bugStatus": {
+    "new": "New",
+    "triaged": "Triaged",
+    "in_progress": "In progress",
+    "fixed": "Fixed",
+    "verified": "Verified",
+    "closed": "Closed",
+    "wont_fix": "Won't fix",
+    "duplicate": "Duplicate",
+    "cannot_reproduce": "Cannot reproduce"
+  },
+  "levels": {
+    "newbie": "Newbie",
+    "bug_spotter": "Bug spotter",
+    "qa_explorer": "QA explorer",
+    "test_ninja": "Test ninja",
+    "bug_slayer": "Bug slayer",
+    "qa_legend": "QA legend"
+  },
+  "badges": {
+    "first_blood": "First blood",
+    "sharp_eye": "Sharp eye",
+    "blocker_buster": "Blocker buster",
+    "polyglot": "Polyglot",
+    "cross_platform": "Cross-platform",
+    "speed_demon": "Speed demon",
+    "streak_master": "Streak master",
+    "security_hawk": "Security hawk",
+    "a11y_champion": "A11y champion",
+    "team_player": "Team player",
+    "centurion": "Centurion",
+    "og_tester": "OG tester"
+  },
+  "messages": {
+    "loginFailed": "Couldn't log you in. Check your details and try again.",
+    "saveFailed": "Couldn't save that yet. Check your connection and try again.",
+    "passwordMismatch": "Passwords do not match yet.",
+    "authNeedsConfirmation": "Account created. Finish email confirmation, then log in.",
+    "liveConnected": "Live",
+    "backendMissing": "Setup",
+    "supabaseMissing": "Supabase env vars are missing. Add VITE_SUPABASE_URL and VITE_SUPABASE_ANON_KEY to make the QA platform live.",
+    "loadingPlatform": "Loading QA hub.",
+    "finishingProfile": "Setting up your tester profile.",
+    "authRestoreFailed": "We couldn't restore your session. Refresh and try again.",
+    "supabaseNotConfigured": "Supabase is not configured.",
+    "dataLoadFailed": "Couldn't load the QA platform data.",
+    "dataLoadTimeout": "The QA hub took too long to load. Refresh and try again.",
+    "mustLoginToReport": "You need to log in before reporting a bug.",
+    "attachmentsUploadFailed": "Couldn't upload the bug attachments.",
+    "noActiveTester": "No tester profile is active.",
+    "mustLoginFirst": "You need to log in first.",
+    "emptyComment": "Comment body is empty.",
+    "adminOnly": "Admin access required."
+  }
+}

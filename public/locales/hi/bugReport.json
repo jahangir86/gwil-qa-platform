@@ -1,0 +1,83 @@
+{
+  "page": {
+    "title": "Bug report करो",
+    "copy": "Fast, clear, useful. यह form एक minute से कम के लिए बनी है।"
+  },
+  "form": {
+    "title": "Quick bug report",
+    "copy": "Strong title, sharp steps, expected result, actual result."
+  },
+  "fields": {
+    "title": "Title",
+    "severity": "Severity",
+    "platform": "Platform",
+    "appVersion": "App version",
+    "category": "Category",
+    "steps": "Steps to reproduce",
+    "expectedResult": "Expected result",
+    "actualResult": "Actual result",
+    "reproducibility": "Reproducibility",
+    "tags": "Tags",
+    "device": "Device info",
+    "network": "Network",
+    "attachments": "Attachments",
+    "consoleLog": "Console log"
+  },
+  "hints": {
+    "attachments": "PNG, JPG, MP4, MOV, WEBM. Screenshot paste भी कर सकते हो।"
+  },
+  "placeholders": {
+    "step": "Step {{number}}",
+    "tags": "score, regression, web",
+    "device": "iPhone 15 Pro, Pixel 8, MacBook Air",
+    "network": "WiFi, cellular, slow 3G",
+    "networkDefault": "WiFi",
+    "networkOffline": "Offline"
+  },
+  "actions": {
+    "addStep": "Step जोड़ो",
+    "submit": "Bug submit करो"
+  },
+  "messages": {
+    "offlineSaved": "अभी offline हो। Bug save हो गई है, online आते ही sync हो जाएगी।",
+    "submitted": "Bug reported! Nice catch.",
+    "savedDraft": "Draft save हो गई।"
+  },
+  "similar": {
+    "title": "Similar bugs",
+    "copy": "नई report भेजने से पहले देख लो कि किसी ने इसे पहले पकड़ा तो नहीं।",
+    "empty": "अभी कोई close match नहीं है। यह नया लग रहा है।"
+  },
+  "linkedRun": {
+    "title": "Linked test run",
+    "copy": "यह bug report एक test plan run से जुड़ी है।",
+    "campaign": "Test plan",
+    "testCase": "Test case"
+  },
+  "tips": {
+    "title": "Quick tips",
+    "one": "Title में exact screen या flow डालो।",
+    "two": "एक report में एक bug रखो।",
+    "three": "अगर bug flaky है, कितनी बार आती है वह बताओ।"
+  },
+  "list": {
+    "title": "Bug tracker",
+    "copy": "Reports को filter, triage और discuss करो पूरी QA crew के साथ।",
+    "filtersTitle": "Filters",
+    "filtersCopy": "Severity, platform, category या status से narrow करो।",
+    "allSeverity": "All severity",
+    "allPlatforms": "All platforms",
+    "allCategories": "All categories",
+    "allStatuses": "All statuses",
+    "bugsTitle": "Bug list",
+    "bugsCopy": "Newest reports, quick status scan के साथ।",
+    "detailCopy": "Full details, comments और quick triage actions."
+  },
+  "comments": {
+    "title": "Comment thread",
+    "pinned": "Pinned",
+    "placeholder": "Context, repro notes या fix verification update जोड़ो।",
+    "action": "Comment post करो",
+    "posted": "Comment post हो गया।"
+  }
+}

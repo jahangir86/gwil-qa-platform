@@ -1,0 +1,18 @@
+{
+  "name": "GWIL QA Volunteer Platform",
+  "short_name": "GWIL QA",
+  "description": "Volunteer QA hub for Guess What I Like.",
+  "start_url": "/qa",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#0a0a0a",
+  "theme_color": "#ff4d8d",
+  "icons": [
+    {
+      "src": "/icons/gwil-qa-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

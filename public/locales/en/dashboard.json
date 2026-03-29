@@ -1,0 +1,209 @@
+{
+  "register": {
+    "title": "Join the GWIL QA crew",
+    "copy": "Three short steps. Then you land on your dashboard.",
+    "eyebrow": "Real onboarding",
+    "linksPlaceholder": "GitHub\nLinkedIn\nPortfolio",
+    "steps": {
+      "0": {
+        "title": "Step 1, identity",
+        "copy": "Tell us who you are, where you are, and which language you want."
+      },
+      "1": {
+        "title": "Step 2, experience and devices",
+        "copy": "Pick the testing work you can do and the devices you have."
+      },
+      "2": {
+        "title": "Step 3, availability",
+        "copy": "Set your time, time zone, and how you want updates."
+      }
+    }
+  },
+  "home": {
+    "title": "Welcome back, {{name}}",
+    "copy": "See what needs testing, what you picked up, and what changed.",
+    "verifyReminder": "Your email is still unverified. You can keep testing now, and verify later."
+  },
+  "profile": {
+    "title": "Tester profile card",
+    "copy": "Your level, XP, badges, and key stats.",
+    "progress": "{{points}} XP to {{level}}",
+    "maxLevel": "You hit the top level. Keep slaying bugs."
+  },
+  "announcements": {
+    "title": "Announcements",
+    "copy": "Pinned updates from the GWIL dev team.",
+    "types": {
+      "release": "New release",
+      "campaign_launch": "New test plan",
+      "bug_fix": "Bug fix",
+      "shoutout": "Shoutout",
+      "general": "General"
+    }
+  },
+  "campaigns": {
+    "title": "Open test plans",
+    "copy": "Pick one that matches your setup and skills.",
+    "testersJoined": "testers on it"
+  },
+  "presence": {
+    "title": "Who is online now",
+    "copy": "See the crew that is testing right now."
+  },
+  "tasks": {
+    "title": "My active tasks",
+    "copy": "Tasks you picked up and need to finish.",
+    "empty": "No active tasks yet. Pick up a test plan to get started.",
+    "logResults": "Open run",
+    "testCases": "{{count}} test cases"
+  },
+  "activity": {
+    "title": "Recent activity",
+    "copy": "New bugs, fixes, and test plan changes.",
+    "bugReported": "{{name}} just reported a bug, {{bug}}",
+    "taskSubmitted": "{{name}} submitted results for {{campaign}}",
+    "bugFixed": "Bug fixed, {{bug}}",
+    "campaignLaunched": "New test plan launched, {{campaign}}",
+    "generic": "Fresh activity just landed."
+  },
+  "tutorial": {
+    "badge": "Quick tour",
+    "next": "Next tip",
+    "finish": "Start testing",
+    "steps": {
+      "overview": {
+        "title": "This dashboard is your QA home base",
+        "body": "Keep an eye on XP, badges, and the test plans that fit your devices."
+      },
+      "campaigns": {
+        "title": "Pick test plans that match your setup",
+        "body": "Filter by platform, language, and test type. Grab what you can actually run."
+      },
+      "bugs": {
+        "title": "Bug reporting is the core move",
+        "body": "A strong title, clean steps, and a screenshot can save the dev team hours."
+      },
+      "leaderboard": {
+        "title": "Leaderboards show impact, not ego",
+        "body": "You can track progress by XP, streak, and country while keeping the tone collaborative."
+      },
+      "learning": {
+        "title": "Learning center helps beginners ramp fast",
+        "body": "If you are new to QA, start there before jumping into a harder test plan."
+      }
+    }
+  },
+  "leaderboard": {
+    "title": "Leaderboard",
+    "copy": "See who is helping the most this week and overall.",
+    "tabs": {
+      "global": "Global",
+      "weekly": "Weekly",
+      "country": "By country"
+    }
+  },
+  "profilePage": {
+    "title": "Profile and badges",
+    "copy": "Manage your tester profile, your work, and your updates.",
+    "tabs": {
+      "overview": "Overview",
+      "contributions": "My work",
+      "notifications": "Notifications"
+    },
+    "identityTitle": "Identity",
+    "identityCopy": "Basic profile details used across test plans and bug reports.",
+    "badgesTitle": "Badges and settings",
+    "badgesCopy": "Your earned badges, language, and region.",
+    "emptyBadges": "No badges yet. Your first bug or finished run will start the collection.",
+    "stats": {
+      "cases": "Cases logged",
+      "comments": "Comments",
+      "unread": "Unread"
+    },
+    "messages": {
+      "profileSaved": "Profile saved.",
+      "notificationsSaved": "Notification settings saved.",
+      "notificationsRead": "Everything is marked as read."
+    },
+    "openWorkTitle": "Open work",
+    "openWorkCopy": "Test plans you still have in progress.",
+    "emptyWork": "No open test plan work right now.",
+    "contributionsTitle": "Recent contributions",
+    "contributionsCopy": "Your latest bugs, test results, comments, and XP changes.",
+    "emptyContributions": "No contribution history yet. Pick a test plan or report a bug to get started.",
+    "openItem": "Open",
+    "notificationSettingsTitle": "Notification settings",
+    "notificationSettingsCopy": "Choose how often you want email and browser updates.",
+    "emailUpdates": "Email updates",
+    "pushUpdates": "Browser updates",
+    "saveNotifications": "Save notification settings",
+    "inboxTitle": "Inbox",
+    "inboxCopy": "Status changes, comments, and test plan updates land here.",
+    "markAllRead": "Mark all read",
+    "markRead": "Mark read",
+    "read": "Read",
+    "unread": "Unread",
+    "emptyNotifications": "Nothing new right now.",
+    "feed": {
+      "types": {
+        "bug": "Bug report",
+        "comment": "Comment",
+        "result": "Test result",
+        "xp": "XP"
+      },
+      "bugMeta": "{{severity}} bug, {{status}}",
+      "commentMeta": "Added more context",
+      "resultMeta": "{{status}} in {{campaign}}",
+      "fallbackTarget": "Untitled item"
+    },
+    "xpEvents": {
+      "register": "Joined the QA crew",
+      "bug_reported": "Bug reported",
+      "critical_bug_reported": "Critical bug reported",
+      "bug_confirmed": "Bug confirmed",
+      "test_result": "Test result saved",
+      "helpful_comment": "Helpful comment",
+      "default": "XP update"
+    }
+  },
+  "learning": {
+    "title": "Learning center",
+    "copy": "Short guides for writing better bugs and running better tests.",
+    "guidesTitle": "Starter guides",
+    "guidesCopy": "Read once, test sharper right away.",
+    "guides": {
+      "goodBug": {
+        "title": "How to write a good bug report",
+        "copy": "Lead with the impact, then make reproduction boringly clear.",
+        "pointOne": "Use a title that names the broken thing and where it happens.",
+        "pointTwo": "List exact steps, not vague summaries.",
+        "pointThree": "Show expected versus actual result in plain language."
+      },
+      "exploratory": {
+        "title": "How to do exploratory testing",
+        "copy": "Move through a flow with intent, then poke at the edges.",
+        "pointOne": "Set a session goal before you tap around.",
+        "pointTwo": "Try interruptions, slow network, and weird inputs.",
+        "pointThree": "Write quick notes while the bug is fresh."
+      },
+      "mobile": {
+        "title": "Testing on mobile, quick tips",
+        "copy": "Small screens and rough networks expose the truth fast.",
+        "pointOne": "Check one-handed reach and tap targets.",
+        "pointTwo": "Watch what happens after app switching and reconnects.",
+        "pointThree": "Capture short screen recordings for tricky repros."
+      },
+      "automation": {
+        "title": "Getting started with automation for GWIL",
+        "copy": "Start with one smoke path before you automate the world.",
+        "pointOne": "Cover signup, create round, and finish round first.",
+        "pointTwo": "Keep scripts stable with resilient selectors.",
+        "pointThree": "Attach logs and screenshots when a run fails."
+      }
+    },
+    "automationTitle": "Automation tester support",
+    "automationCopy": "Starter scripts and CI notes stay close to live test plans.",
+    "docsTitle": "Base app URL and docs",
+    "docsCopy": "Point your smoke tests at the public web app and layer in deep link and mobile checks after that."
+  }
+}

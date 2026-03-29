@@ -1,0 +1,227 @@
+{
+  "brand": {
+    "name": "GWIL QA",
+    "tagline": "Хаб тестеров-волонтёров"
+  },
+  "nav": {
+    "dashboard": "Дашборд",
+    "campaigns": "Тест-планы",
+    "report": "Отправить баг",
+    "bugs": "Баги",
+    "leaderboard": "Топ",
+    "learning": "Обучение",
+    "admin": "Админ",
+    "profile": "Профиль"
+  },
+  "actions": {
+    "switchLanguage": "Сменить язык",
+    "toggleTheme": "Сменить тему",
+    "login": "Войти",
+    "logout": "Выйти",
+    "join": "Стать тестером",
+    "viewAll": "Смотреть всё",
+    "pickUp": "Взять",
+    "back": "Назад",
+    "next": "Дальше",
+    "finish": "Закончить",
+    "saveDraft": "Сохранить черновик",
+    "save": "Сохранить",
+    "saving": "Вхожу..."
+  },
+  "labels": {
+    "email": "Почта",
+    "password": "Пароль",
+    "confirmPassword": "Подтверди пароль",
+    "fullName": "Полное имя",
+    "displayName": "Ник",
+    "country": "Страна",
+    "language": "Язык",
+    "experienceLevel": "Уровень опыта",
+    "testingTypes": "Что тестируешь",
+    "devices": "Устройства",
+    "tools": "Инструменты",
+    "profileLinks": "Ссылки",
+    "hoursPerWeek": "Часов в неделю",
+    "timezone": "Часовой пояс",
+    "emailDigest": "Почта и пуши",
+    "xp": "XP",
+    "bugs": "Баги",
+    "testsCompleted": "Тесты",
+    "sessionsLogged": "Сессии",
+    "streakDays": "Дней подряд",
+    "testerFallback": "Тестер",
+    "adminFallback": "Админ"
+  },
+  "priority": {
+    "critical": "Критично",
+    "high": "Высокий",
+    "medium": "Средний",
+    "low": "Низкий"
+  },
+  "platforms": {
+    "ios": "iOS",
+    "android": "Android",
+    "web": "Web"
+  },
+  "experience": {
+    "beginner": "Новичок",
+    "intermediate": "Средний",
+    "advanced": "Продвинутый",
+    "professional": "Профи QA"
+  },
+  "testingTypes": {
+    "manual_functional": "Ручное функциональное тестирование",
+    "ui_ux": "Проверка UI и UX",
+    "exploratory": "Исследовательское тестирование",
+    "regression": "Регрессия",
+    "accessibility": "Тестирование доступности",
+    "performance": "Тестирование производительности",
+    "security": "Тестирование безопасности",
+    "api": "Тестирование API",
+    "automation": "Автотесты",
+    "localization": "Проверка локализации",
+    "cross_browser": "Кроссбраузерное тестирование",
+    "mobile_device": "Тестирование на мобильных устройствах",
+    "network_conditions": "Проверка на плохой сети"
+  },
+  "devices": {
+    "iphone_older": "iPhone, старше iPhone 12",
+    "iphone_mid": "iPhone 12-14",
+    "iphone_latest": "iPhone 15 и новее",
+    "android_budget": "Android, бюджетный",
+    "android_mid": "Android, средний класс",
+    "android_flagship": "Android, флагман",
+    "tablet": "iPad или Android-планшет",
+    "desktop_windows": "Десктоп, Windows",
+    "desktop_macos": "Десктоп, macOS",
+    "desktop_linux": "Десктоп, Linux",
+    "desktop_chromeos": "Десктоп, ChromeOS",
+    "browser_chrome": "Chrome",
+    "browser_safari": "Safari",
+    "browser_firefox": "Firefox",
+    "browser_edge": "Edge",
+    "browser_arc": "Arc",
+    "browser_brave": "Brave",
+    "browser_samsung": "Samsung Internet"
+  },
+  "tools": {
+    "selenium": "Selenium",
+    "cypress": "Cypress",
+    "playwright": "Playwright",
+    "appium": "Appium",
+    "postman": "Postman",
+    "insomnia": "Insomnia",
+    "charles": "Charles Proxy",
+    "mitmproxy": "mitmproxy",
+    "browserstack": "BrowserStack",
+    "lambdatest": "LambdaTest",
+    "jira": "Jira",
+    "linear": "Linear",
+    "github_issues": "GitHub Issues",
+    "screen_recording": "Запись экрана"
+  },
+  "availability": {
+    "1-2": "1-2 часа",
+    "3-5": "3-5 часов",
+    "5-10": "5-10 часов",
+    "10+": "10+ часов"
+  },
+  "notificationPrefs": {
+    "daily": "Ежедневная сводка",
+    "weekly": "Недельная сводка",
+    "realtime": "Моментально"
+  },
+  "severity": {
+    "blocker": "Блокер",
+    "critical": "Критично",
+    "major": "Серьёзно",
+    "minor": "Небольшой",
+    "cosmetic": "Косметика",
+    "suggestion": "Идея"
+  },
+  "categories": {
+    "game_flow": "Игровой поток",
+    "scoring": "Подсчёт очков",
+    "ui_ux": "UI и UX",
+    "performance": "Производительность",
+    "crash": "Краш",
+    "localization": "Локализация",
+    "security": "Безопасность",
+    "accessibility": "Доступность",
+    "other": "Другое"
+  },
+  "reproducibility": {
+    "always": "Всегда",
+    "sometimes": "Иногда",
+    "rare": "Редко",
+    "once": "Один раз"
+  },
+  "taskStatus": {
+    "not_started": "Не начато",
+    "in_progress": "В работе",
+    "submitted": "Отправлено",
+    "reviewed": "Проверено",
+    "accepted": "Принято",
+    "rejected": "Отклонено"
+  },
+  "testResultStatus": {
+    "pass": "Пройдено",
+    "fail": "Провал",
+    "blocked": "Заблокировано",
+    "skipped": "Пропущено"
+  },
+  "bugStatus": {
+    "new": "Новый",
+    "triaged": "Разобран",
+    "in_progress": "В работе",
+    "fixed": "Исправлен",
+    "verified": "Проверен",
+    "closed": "Закрыт",
+    "wont_fix": "Не будем чинить",
+    "duplicate": "Дубликат",
+    "cannot_reproduce": "Не воспроизвели"
+  },
+  "levels": {
+    "newbie": "Новичок",
+    "bug_spotter": "Охотник за багами",
+    "qa_explorer": "QA-исследователь",
+    "test_ninja": "Тест-ниндзя",
+    "bug_slayer": "Убийца багов",
+    "qa_legend": "Легенда QA"
+  },
+  "badges": {
+    "first_blood": "Первый баг",
+    "sharp_eye": "Острый глаз",
+    "blocker_buster": "Ломаю блокеры",
+    "polyglot": "Полиглот",
+    "cross_platform": "Кроссплатформенный",
+    "speed_demon": "Скоростной",
+    "streak_master": "Мастер серии",
+    "security_hawk": "Ястреб безопасности",
+    "a11y_champion": "Чемпион a11y",
+    "team_player": "Командный игрок",
+    "centurion": "Центурион",
+    "og_tester": "Олдскульный тестер"
+  },
+  "messages": {
+    "loginFailed": "Не получилось войти. Проверь данные и попробуй ещё раз.",
+    "saveFailed": "Пока не вышло сохранить. Проверь сеть и попробуй ещё раз.",
+    "passwordMismatch": "Пароли пока не совпадают.",
+    "authNeedsConfirmation": "Аккаунт создан. Проверь почту, чтобы закончить вход, если подтверждение email включено в Supabase.",
+    "liveConnected": "Live backend",
+    "backendMissing": "Нужна настройка",
+    "supabaseMissing": "Не хватает env-переменных Supabase. Добавь VITE_SUPABASE_URL и VITE_SUPABASE_ANON_KEY, чтобы платформа стала живой.",
+    "loadingPlatform": "Загружаю QA-платформу.",
+    "finishingProfile": "Дособираю твой профиль тестера.",
+    "authRestoreFailed": "Не получилось восстановить сессию. Обнови страницу и попробуй ещё раз.",
+    "supabaseNotConfigured": "Supabase пока не настроен.",
+    "dataLoadFailed": "Не получилось загрузить данные QA-платформы.",
+    "dataLoadTimeout": "QA-платформа грузится слишком долго. Обнови страницу и попробуй ещё раз.",
+    "mustLoginToReport": "Сначала войди, потом отправляй баг.",
+    "attachmentsUploadFailed": "Не получилось загрузить вложения к багу.",
+    "noActiveTester": "Активного профиля тестера нет.",
+    "mustLoginFirst": "Сначала войди.",
+    "emptyComment": "Комментарий пустой.",
+    "adminOnly": "Нужен доступ админа."
+  }
+}
